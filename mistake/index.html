@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apology — Interactive Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>For Ishu — I'm Really Sorry Baby girl ❤️</h1>
+      <p class="subtitle">A little interactive surprise to say I messed up and I care. im not sure if it will make u feel better but atleast i want to make some effort to let you understand im sincerly sorry and i not just apologizing without meaning it.</p>
+    </div>
+    <div class="top-controls">
+      <button id="startBtn" class="btn primary">Start Surprise Text</button>
+      <button id="playPauseSong" class="btn">Play Song</button>
+    </div>
+  </header>
+
+  <main class="main container">
+    <!-- HERO / INTRO -->
+    <section class="hero card">
+      <div class="hero-left">
+        <h2>Hey — I want to fix this</h2>
+        <p>There was a miscommunication — I said a word wrong from the word i thought to say. This little site has memories, games, and a big apology hidden inside. Tap, pop, spin, and read — please.</p>
+
+        <div class="controls">
+          <button id="openSlideshow" class="btn ghost">Open Slideshow(click the again when u want to see ballons)</button>
+          <button id="spawnBalloonsBtn" class="btn">Spawn Balloons(click the ballons)</button>
+          <button id="openWheelBtn" class="btn ghost">Open Apology Wheel</button>
+        </div>
+
+        <div id="typeArea" class="message-box" hidden>
+          <div id="typewriter" class="typewriter"></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div id="slideshow" class="slideshow">
+          <div id="slides" class="slides"></div>
+          <div class="slide-controls">
+            <button id="prevSlide" class="btn ghost">◀</button>
+            <button id="nextSlide" class="btn ghost">▶</button>
+          </div>
+        </div>
+
+        <div id="balloonArea" class="balloon-area">
+          <div id="balloonsHolder" class="balloonsHolder"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- wheel section -->
+    <section id="wheelSection" class="card wheel-card" hidden>
+      <h3>Spin the Apology Wheel</h3>
+      <div class="wheel-wrap">
+        <canvas id="wheelCanvas" width="320" height="320"></canvas>
+        <div class="wheel-controls">
+          <button id="spinBtn" class="btn primary">Spin</button>
+        </div>
+      </div>
+      <p id="wheelResult" class="wheel-result"></p>
+    </section>
+
+    <!-- final letter -->
+    <section class="card final-card">
+      <h3>Final Letter</h3>
+      <div class="message-box">
+        <div id="finalLetterPreview">(The final letter will appear after the reveal.)</div>
+        <div class="final-actions">
+          <button id="finalRevealBtn" class="btn primary">Reveal Letter</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Personalize images in <code>/images/</code> and your song as <code>song.mp3</code>.</small>
+  </footer>
+
+  <!-- audio (no controls - custom button handles play / pause) -->
+  <audio id="song" src="song.mp3" preload="auto"></audio>
+
+  <!-- script -->
+  <script src="script.js"></script>
+</body>
+</html>
